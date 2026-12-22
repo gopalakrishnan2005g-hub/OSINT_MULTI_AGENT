@@ -1,0 +1,249 @@
+
+.honeypot-panel {
+  margin: 24px 0;
+  padding: 24px;
+  border: 1px solid #334155;
+  border-radius: 16px;
+  background: #0f172a;
+  color: #e2e8f0;
+  font-family: inherit;
+}
+
+.honeypot-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.honeypot-heading h2 {
+  margin: 4px 0 8px;
+  font-size: 24px;
+}
+
+.honeypot-eyebrow {
+  margin: 0;
+  color: #67e8f9;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.honeypot-description {
+  color: #94a3b8;
+  margin: 0 0 16px;
+  line-height: 1.6;
+}
+
+.honeypot-badge {
+  border: 1px solid #0e7490;
+  color: #67e8f9;
+  background: #083344;
+  border-radius: 20px;
+  padding: 7px 12px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.honeypot-notice {
+  padding: 12px 14px;
+  margin: 12px 0 16px;
+  border-left: 3px solid #38bdf8;
+  background: #172554;
+  color: #dbeafe;
+  line-height: 1.6;
+  font-size: 13px;
+}
+
+.honeypot-toolbar {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.honeypot-form {
+  display: grid;
+  gap: 16px;
+}
+
+.honeypot-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.honeypot-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.honeypot-field label {
+  color: #cbd5e1;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.honeypot-field input,
+.honeypot-field select,
+.honeypot-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 12px;
+  border: 1px solid #475569;
+  border-radius: 8px;
+  background: #020617;
+  color: #f8fafc;
+  font: inherit;
+  font-size: 14px;
+}
+
+.honeypot-field input:focus,
+.honeypot-field select:focus,
+.honeypot-field textarea:focus {
+  outline: 2px solid #22d3ee;
+  outline-offset: 1px;
+}
+
+.honeypot-field textarea {
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.honeypot-field small {
+  color: #94a3b8;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.honeypot-consent {
+  display: grid;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid #334155;
+  border-radius: 10px;
+}
+
+.honeypot-consent label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: #cbd5e1;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.honeypot-consent input {
+  margin-top: 3px;
+  accent-color: #22d3ee;
+}
+
+.honeypot-primary,
+.honeypot-secondary {
+  border-radius: 8px;
+  padding: 11px 15px;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.honeypot-primary {
+  border: 1px solid #0891b2;
+  background: #0e7490;
+  color: white;
+}
+
+.honeypot-secondary {
+  border: 1px solid #475569;
+  background: #1e293b;
+  color: #e2e8f0;
+}
+
+.honeypot-primary:hover:not(:disabled),
+.honeypot-secondary:hover:not(:disabled) {
+  filter: brightness(1.15);
+}
+
+.honeypot-primary:disabled,
+.honeypot-secondary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.honeypot-result {
+  margin-top: 20px;
+  padding: 16px;
+  border: 1px solid #0e7490;
+  border-radius: 10px;
+  background: #082f49;
+  overflow-wrap: anywhere;
+}
+
+.honeypot-result h3 {
+  margin-top: 0;
+}
+
+.honeypot-result p {
+  line-height: 1.5;
+}
+
+.honeypot-error {
+  border-color: #b91c1c;
+  background: #450a0a;
+  color: #fecaca;
+}
+
+.honeypot-hash {
+  display: grid;
+  gap: 8px;
+  margin: 14px 0;
+}
+
+.honeypot-hash code,
+.honeypot-result pre {
+  display: block;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.honeypot-hash code {
+  padding: 10px;
+  border-radius: 6px;
+  background: #020617;
+}
+
+.honeypot-result details {
+  margin-top: 14px;
+}
+
+.honeypot-result summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.honeypot-result pre {
+  padding: 12px;
+  border-radius: 8px;
+  background: #020617;
+  overflow-x: auto;
+}
+
+@media (max-width: 640px) {
+  .honeypot-panel {
+    padding: 16px;
+  }
+
+  .honeypot-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .honeypot-heading h2 {
+    font-size: 21px;
+  }
+}

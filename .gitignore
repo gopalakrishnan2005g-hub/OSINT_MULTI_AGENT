@@ -1,0 +1,30 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+backend/venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Local database
+backend/osint.db
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+
+# Generated reports and private evidence
+reports/
+evidence/
+backend/reports/
+backend/evidence/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
